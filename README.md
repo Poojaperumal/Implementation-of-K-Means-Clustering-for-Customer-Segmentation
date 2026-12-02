@@ -173,7 +173,8 @@ plt.show()
 
 
 
-<img width="444" height="253" alt="image" src="https://github.com/user-attachments/assets/bb52bf35-4ba2-4608-8242-e040b4b153d4" />
+<img width="444" height="253" alt="image" src="https://github.com/user-attachments/assets/bb52bf35-4ba2-4608-8242-e040b4b153d4"
+    />
 
 
 
