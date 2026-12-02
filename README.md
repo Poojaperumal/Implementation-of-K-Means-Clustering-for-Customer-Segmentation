@@ -162,11 +162,21 @@ plt.show()
 ## Output:
 <img width="743" height="675" alt="Screenshot 2026-08-22 091434" src="https://github.com/user-attachments/assets/bab26d77-16cc-474f-8c52-8081c61d4fa1" />
 
+
+
 <Figure size 600x400 with 1 Axes><img width="540" height="391" alt="image" src="https://github.com/user-attachments/assets/ab5fade7-1cbd-4c73-bd94-0f4df958a0d4" />
+
+
+
 
 <Figure size 600x400 with 1 Axes><img width="545" height="391" alt="image" src="https://github.com/user-attachments/assets/3afe7ae4-6336-4a16-80a5-8d2ca941d5ad" />
 
+
+
 <img width="444" height="253" alt="image" src="https://github.com/user-attachments/assets/bb52bf35-4ba2-4608-8242-e040b4b153d4" />
+
+
+
 
 <Figure size 800x600 with 1 Axes><img width="695" height="545" alt="image" src="https://github.com/user-attachments/assets/4b139f94-7d2e-4373-b867-3ae103daae52" />
 
